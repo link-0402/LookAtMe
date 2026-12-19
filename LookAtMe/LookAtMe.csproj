@@ -10,4 +10,8 @@
     <ItemGroup>
         <PackageReference Include="NAudio" Version="2.2.1" />
     </ItemGroup>
+    <ItemGroup>
+        <!-- Dalamud reads a dev plugin's installer icon from images\icon.png beside the DLL (rendered from icon.svg). -->
+        <None Include="images\icon.png" CopyToOutputDirectory="PreserveNewest" />
+    </ItemGroup>
 </Project>
